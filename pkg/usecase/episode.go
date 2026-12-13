@@ -71,7 +71,7 @@ func (u *UsecaseImpl) ListEpisodes(ctx context.Context, req *ListEpisodesRequest
 
 	go func() {
 		_ = u.external.SendViewEvents(context.WithoutCancel(ctx), episodeIDs)
-	}
+	}()
 
 	resp := &ListEpisodesResponse{
 		Episodes: episodes,
