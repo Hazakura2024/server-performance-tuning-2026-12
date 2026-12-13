@@ -19,6 +19,8 @@ func sanitizeText(s string) string {
   s = reControl.ReplaceAllString(s, "")
   s = reSpaces.ReplaceAllString(s, " ")
 return strings.TrimSpace(s)
+}
+
 
 func sanitizeListEpisodes(resp *ListEpisodesResponse) {
 	for _, e := range resp.Episodes {
