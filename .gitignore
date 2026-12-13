@@ -3,3 +3,46 @@
 bin/*
 vendor/*
 tmp/
+
+# ===== Tooling (Go / dev) =====
+.idea/*
+.cache/*
+bin/*
+vendor/*
+tmp/
+
+# ===== Local installers / downloads =====
+# AWS CLI v2 installer (awscliv2.zip を展開したもの)
+/aws/
+awscliv2.zip
+# Session Manager plugin
+session-manager-plugin.deb
+*.deb
+*.rpm
+
+# ===== Secrets / credentials =====
+*.pem
+*.key
+.aws/
+.env
+.env.*.local
+!.env.local
+
+# ===== Load test / profiling output =====
+*.pprof
+*.prof
+k6/results/
+*.log
+
+# ===== Go build / test artifacts =====
+*.test
+*.out
+coverage.*
+
+# ===== Editors / OS =====
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
